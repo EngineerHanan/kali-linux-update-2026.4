@@ -12,7 +12,7 @@
 
 ما هي الأدوات الجديدة:
 
-CryptoLyzer:
+1-CryptoLyzer:
 
 أداة لتحليل بروتوكولات وإعدادات التشفير. يمكن أن تساعد في فهم البروتوكولات والخوارزميات والإعدادات التي يدعمها خادم تملكينه أو لديك تصريح بتقييمه.
 
@@ -31,23 +31,21 @@ cryptolyze --help
 ```bash
 cryptolyze tls versions your-authorized-domain.example
 
-Koi: 
-Koi هو Reverse Shell Handler يدعم إدارة أكثر من جلسة. وهو ليس ماسحاً لاكتشاف ثغرات الويب، ولا يلزم عادةً في اختبارات Bug Bounty الاعتيادية.
+2-Koi: 
+ هو Reverse Shell Handler يدعم إدارة أكثر من جلسة. وهو ليس ماسحاً لاكتشاف ثغرات الويب، ولا يلزم عادةً في اختبارات Bug Bounty الاعتيادية.
 
 استخدامها:
-مستمع وإدارة عدة جلسات Reverse Shell، مع خصائص لإدارة الجلسات ومراجعة سجلاتها  في اختبارات مصرح بها في مرحلة Post-Exploitation
-
+Post-Exploitation
 تثبيت الأداة وعرض المساعدة:
 ```bash
 sudo apt install koi
 koi --help
 
-Rekono: 
+3-Rekono: 
 هي منصة لأتمتة اكتشاف وتحليل Attack Surface. تستخدم في دعم مراحل   Reconnaissance وجمع المعلومات عن الأصول الرقمية ضمن النطاق المصرح به.
 
 استخدامها:
- في مرحلة أتمتة أجزاء من التقييم الأمني وربط نتائج أدوات اكتشاف الأصول والفحص والبحث عن الثغرات Reconnaissance وSecurity Assessment
-
+Reconnaissance وSecurity Assessment
 التثبيت:
 ```bash
 sudo apt install rekono
@@ -68,11 +66,12 @@ rekono status
 ```bash
 rekono stop
 
-Scrappy: 
+4-Scrappy: 
 تستخرج الأداة معلومات من ملفات PDF، مثل البيانات الوصفية والكلمات المتكررة والكلمات ذات Entropy مرتفع. وقد تُستخدم النتائج لتكوين قوائم كلمات مخصصة، ولذلك يجب التعامل مع المستندات والنتائج بحذر.
 
 استخدامها:
-تحليل ملفات PDF من حيث البيانات الوصفية وتكرار الكلمات وEntropyفي مرحلة ، وإنتاج قوائم كلمات مخصصة Document Analysis / Wordlist Preparation  
+Document Analysis / Wordlist Preparation
+
 
 التثبيت:
 ```bash
@@ -90,10 +89,9 @@ scrappy -f sample.pdf -m metadata -o metadata.txt
 ```bash
 scrappy -f sample.pdf -m word-frequency -o frequent-words.txt
 
-Zeditor: 
-محرر أكواد عالي الأداء يتضمن ميزات مثل تمييز الصياغة، ودعم Language Server Protocol، والتكامل مع Git والطرفية، والتعاون الفوري، وميزات مساعدة بالذكاء الاصطناعي.
+5-Zeditor: 
+محرر أكواد عالي الأداء يتضمن ميزات مثل تمييز الصياغة، ودعم Language Server Protocol، والتكامل مع Git وميزات مساعدة بالذكاء الاصطناعي.
 استخدامها:
-محرر أكواد يدعم ميزات التطوير والتكامل مع Git والطرفية والتعاون الفوري
 Development / Reporting Support
 
 التثبيت:
