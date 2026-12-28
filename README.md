@@ -13,7 +13,12 @@
 ما هي الأدوات الجديدة:
 
 CryptoLyzer:
+
 أداة لتحليل بروتوكولات وإعدادات التشفير. يمكن أن تساعد في فهم البروتوكولات والخوارزميات والإعدادات التي يدعمها خادم تملكينه أو لديك تصريح بتقييمه.
+
+استخدامها:
+تحليل بروتوكولات وإعدادات التشفير مثل TLS وSSL وSSH وDNSSEC، إضافة إلى إعدادات HTTP وسجلات DNSفي مرحلة  Security Assessment
+
 تثبيت الحزمة:
 ```bash
 sudo apt install python3-cryptolyzer
@@ -28,6 +33,10 @@ cryptolyze tls versions your-authorized-domain.example
 
 Koi: 
 Koi هو Reverse Shell Handler يدعم إدارة أكثر من جلسة. وهو ليس ماسحاً لاكتشاف ثغرات الويب، ولا يلزم عادةً في اختبارات Bug Bounty الاعتيادية.
+
+استخدامها:
+مستمع وإدارة عدة جلسات Reverse Shell، مع خصائص لإدارة الجلسات ومراجعة سجلاتها  في اختبارات مصرح بها في مرحلة Post-Exploitation
+
 تثبيت الأداة وعرض المساعدة:
 ```bash
 sudo apt install koi
@@ -35,6 +44,10 @@ koi --help
 
 Rekono: 
 هي منصة لأتمتة اكتشاف وتحليل Attack Surface. تستخدم في دعم مراحل   Reconnaissance وجمع المعلومات عن الأصول الرقمية ضمن النطاق المصرح به.
+
+استخدامها:
+ في مرحلة أتمتة أجزاء من التقييم الأمني وربط نتائج أدوات اكتشاف الأصول والفحص والبحث عن الثغرات Reconnaissance وSecurity Assessment
+
 التثبيت:
 ```bash
 sudo apt install rekono
@@ -57,6 +70,10 @@ rekono stop
 
 Scrappy: 
 تستخرج الأداة معلومات من ملفات PDF، مثل البيانات الوصفية والكلمات المتكررة والكلمات ذات Entropy مرتفع. وقد تُستخدم النتائج لتكوين قوائم كلمات مخصصة، ولذلك يجب التعامل مع المستندات والنتائج بحذر.
+
+استخدامها:
+تحليل ملفات PDF من حيث البيانات الوصفية وتكرار الكلمات وEntropyفي مرحلة ، وإنتاج قوائم كلمات مخصصة Document Analysis / Wordlist Preparation  
+
 التثبيت:
 ```bash
 sudo apt install scrappy
@@ -75,6 +92,10 @@ scrappy -f sample.pdf -m word-frequency -o frequent-words.txt
 
 Zeditor: 
 محرر أكواد عالي الأداء يتضمن ميزات مثل تمييز الصياغة، ودعم Language Server Protocol، والتكامل مع Git والطرفية، والتعاون الفوري، وميزات مساعدة بالذكاء الاصطناعي.
+استخدامها:
+محرر أكواد يدعم ميزات التطوير والتكامل مع Git والطرفية والتعاون الفوري
+Development / Reporting Support
+
 التثبيت:
 ```bash
 sudo apt install zeditor
@@ -84,26 +105,32 @@ sudo apt install zeditor
 zeditor \~/web-assessments
 
 
-مراحل واستخدامات الأدوات:
-الأداة	الاستخدام الأساسي	المرحلة أو المجال
-CryptoLyzer	تحليل بروتوكولات وإعدادات التشفير مثل TLS وSSL وSSH وDNSSEC، إضافة إلى إعدادات HTTP وسجلات DNS	Security Assessment
-Koi	مستمع وإدارة عدة جلسات Reverse Shell، مع خصائص لإدارة الجلسات ومراجعة سجلاتها	Post-Exploitation في اختبارات مصرح بها
-Rekono	أتمتة أجزاء من التقييم الأمني وربط نتائج أدوات اكتشاف الأصول والفحص والبحث عن الثغرات	Reconnaissance وSecurity Assessment
-ScrapPY (scrappy)	تحليل ملفات PDF من حيث البيانات الوصفية وتكرار الكلمات وEntropy، وإنتاج قوائم كلمات مخصصة	Document Analysis / Wordlist Preparation
-Zed (zeditor)	محرر أكواد يدعم ميزات التطوير والتكامل مع Git والطرفية والتعاون الفوري	Development / Reporting Support
-
-
 خطوات تحديث Kali Linux:
 
-1- تحديث مستودعات الحزم (sudo apt update)
+1- تحديث مستودعات الحزم 
 
-2- تحديث النظام والحزم (sudo apt full-upgrade -y)
+```bash
+sudo apt update
 
-3- إعادة تشغيل النظام عند الحاجة (sudo reboot)
+2- تحديث النظام والحزم 
 
-4- التحقق من الإصدار (grep VERSION /etc/os-release)
+```bash
+sudo apt full-upgrade -y
 
-5- وللتحقق من إصدار Kernel:( uname -r)
+3- إعادة تشغيل النظام عند الحاجة 
+
+```bash
+sudo reboot
+
+4- التحقق من الإصدار 
+
+```bash
+grep VERSION /etc/os-release
+
+5- وللتحقق من إصدار Kernel
+
+```bash
+ uname -r
 
 
 لماذا تستحق هذه الأدوات التجربة؟ لمختصي الأمن السيبراني، فإن قيمة أدوات Kali لا تكمن في عددها، بل في فهم آلية عملها، وتحليل نتائجها، والتحقق من الثغرات الأمنية التي قد تكشف عنها.
